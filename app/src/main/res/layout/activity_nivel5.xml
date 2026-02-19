@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/roxo"
+    tools:context=".Nivel5">
+
+
+    <TextView
+        android:id="@+id/textviewMensagem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:gravity="center"
+        android:text=""
+        android:textColor="@color/white"
+        android:textSize="25sp"
+        android:layout_marginBottom="20dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/textviewPontuação"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Pontuação"
+            android:textColor="@color/white"
+            android:textSize="25sp" />
+        <TextView
+            android:id="@+id/textviewPontos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="0"
+            android:textColor="@color/white"
+            android:textSize="25sp" />
+    </LinearLayout>
+    <TextView
+        android:id="@+id/textviewNivel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:gravity="center"
+        android:text="Nível 5/10"
+        android:textColor="@color/white"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+
+
+    <ImageView
+        android:layout_width="350dp"
+        android:layout_height="300dp"
+        android:layout_gravity="center"
+        android:src="@drawable/novazel" />
+
+    <TextView
+        android:id="@+id/textviewQuestao"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="5dp"
+        android:text="Qual a Bandeira representada na Imagem?"
+        android:textColor="@color/white"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:gravity="center"/>
+
+    <Button
+        android:layout_marginTop="30dp"
+        android:id="@+id/btnOpcaoA"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Austrália"
+        android:textSize="20sp"
+        android:backgroundTint="@color/roxoclaro"/>
+
+    <Button
+        android:layout_marginTop="5dp"
+        android:id="@+id/btnOpcaoB"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Fiji"
+        android:textSize="20sp"
+        android:backgroundTint="@color/roxoclaro"/>
+
+    <Button
+        android:layout_marginTop="5dp"
+        android:id="@+id/btnOpcaoC"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Nova Zelândia"
+        android:textSize="20sp"
+        android:backgroundTint="@color/roxoclaro"/>
+    <Button
+        android:layout_marginTop="5dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/btnOpcaoD"
+        android:text="Ilhas Cook"
+        android:textSize="20sp"
+        android:gravity="center"
+        android:backgroundTint="@color/roxoclaro"/>
+
+
+
+
+</LinearLayout>
